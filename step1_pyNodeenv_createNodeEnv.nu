@@ -4,14 +4,14 @@
 #【描述】  步骤1. 以 pyNodeenv 创建 NodeEnv环境
 # [输出]  pcf.prjPATH
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
-use /prj/script/NodeJsPrjEnv/base/PATH_init.nu MUt
-source /prj/script/NodeJsPrjEnv/util.nu
+source /prj/NodeJsPrjEnv/PrjCfg.nu
+use /prj/NodeJsPrjEnv/base/PATH_init.nu MUt
+source /prj/NodeJsPrjEnv/util.nu
 #提供函数 OsCheck, dos2unix_dir,     
-use /prj/script/NodeJsPrjEnv/base/Must.nu MUt
+use /prj/NodeJsPrjEnv/base/Must.nu MUt
 # 激活conda_env 
-source /prj/script/NodeJsPrjEnv/alias__condaEnvActivate.nu
-source /prj/script/NodeJsPrjEnv/step2_prjNodeEnv_basicTool_install.nu
+source /prj/NodeJsPrjEnv/alias__condaEnvActivate.nu
+source /prj/NodeJsPrjEnv/step2_prjNodeEnv_basicTool_install.nu
 
 
 

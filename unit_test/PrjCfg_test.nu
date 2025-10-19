@@ -1,9 +1,9 @@
 #!/usr/bin/nushell
 
 #[使用]
-#nushell /prj/script/NodeJsPrjEnv/unit_test/PrjCfg_test.nu
+#nushell /prj/NodeJsPrjEnv/unit_test/PrjCfg_test.nu
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
+source /prj/NodeJsPrjEnv/PrjCfg.nu
 delPrjCfg "/app/nodejs18prj/"
 savePrjCfg "/app/nodejs18prj/" {NodeVer: "18.20.3"  }
 readPrjCfg "/app/nodejs18prj/"

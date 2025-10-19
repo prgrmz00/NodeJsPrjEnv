@@ -3,12 +3,12 @@
 
 #【描述】  断言 which xxx==$Xxx
 #[使用]
-#source /prj/script/NodeJsPrjEnv/_assert_NodeBin_which.nu
+#source /prj/NodeJsPrjEnv/_assert_NodeBin_which.nu
 #_assert_NodeBin_which_node_npm
 #_assert_NodeBin_which_yarn
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
-use /prj/script/NodeJsPrjEnv/base/Must.nu MUt
+source /prj/NodeJsPrjEnv/PrjCfg.nu
+use /prj/NodeJsPrjEnv/base/Must.nu MUt
 
 
 

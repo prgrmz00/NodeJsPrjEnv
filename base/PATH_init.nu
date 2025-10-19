@@ -1,13 +1,13 @@
 #!/usr/bin/nushell
 
 #[使用]
-#use /prj/script/base/PATH_init.nu MUt
+#use /prj/base/PATH_init.nu MUt
 #$env.PATH  =  (MUt PATH_init_append)
 #$env.PATH  =  (MUt PATH_init_append "/app/bin/:/tmp/bin")
 #$env.PATH  =  (MUt PATH_init_prepend "/app2/bin/:/tmp/binX")
 # 对 _PATH_init 左侧追加L 右侧追加 R
 #$env.PATH  =  (MUt PATH_init_LR --L "/prj/cmd-wrap/.venv/bin:LLL" --R "/prj/cmd-wrap/tool_bin/:RRR" )
-#use /prj/script/base/PATH_init.nu PATHtxt_init
+#use /prj/base/PATH_init.nu PATHtxt_init
 #$PATHtxt_init
 
 #[备注] 由于nushell函数内部修改 $env.PATH 对外部不起作用, 因此 只能 要求外部对 $env.PATH 赋值

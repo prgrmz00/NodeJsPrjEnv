@@ -2,10 +2,10 @@
 
 #[描述] nushell判断外部命令是否正常退出
 #[使用举例]
-#1.#use /prj/script/base/exit_code/ExitOk.nu MUt
+#1.#use /prj/base/exit_code/ExitOk.nu MUt
 #if (^ls | MUt  ExitOk) {^echo "ok"}
 #if (^ls | MUt  ExitBad) {^echo "bad"}
-#2.#use /prj/script/base/exit_code/ExitOk.nu MUt [ExitOk,ExitBad]
+#2.#use /prj/base/exit_code/ExitOk.nu MUt [ExitOk,ExitBad]
 #if (^ls |    ExitOk) {^echo "ok"}
 #if (^ls |    ExitBad) {^echo "bad"}
 

@@ -7,22 +7,22 @@
 #【用法举例】 
 #新建项目 /app/nodejs18prj , 并在项目目录下新建nodejs-v18.20.3环境
 #1. bash下(无tab_tab自动完成提醒):  
-#   nushell  /prj/script/NodeJsPrjEnv/main.nu    --PrjHome /app/nodejs18prj/ --NodeVer  18.20.3
+#   nushell  /prj/NodeJsPrjEnv/main.nu    --PrjHome /app/nodejs18prj/ --NodeVer  18.20.3
 #2. nushell下(有tab_tab自动完成提醒):  
 #/usr/bin/nushell
-#source  /prj/script/NodeJsPrjEnv/main.nu
+#source  /prj/NodeJsPrjEnv/main.nu
 #new_NodeJsPrjEnv --两次tab有参数提醒
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
-use /prj/script/NodeJsPrjEnv/base/Must.nu MUt
+source /prj/NodeJsPrjEnv/PrjCfg.nu
+use /prj/NodeJsPrjEnv/base/Must.nu MUt
 # 激活conda_env 
-source /prj/script/NodeJsPrjEnv/mirrorCfg.nu
-source /prj/script/NodeJsPrjEnv/step2_prjNodeEnv_basicTool_install.nu
+source /prj/NodeJsPrjEnv/mirrorCfg.nu
+source /prj/NodeJsPrjEnv/step2_prjNodeEnv_basicTool_install.nu
 
 
-source /prj/script/NodeJsPrjEnv/step1_pyNodeenv_createNodeEnv.nu
+source /prj/NodeJsPrjEnv/step1_pyNodeenv_createNodeEnv.nu
 
- use /prj/script/NodeJsPrjEnv/base/Must.nu MUt
+ use /prj/NodeJsPrjEnv/base/Must.nu MUt
 
 def _assert_IsDir [ dirPath: string ] {
 let errMsg175 = $"目录路径不存在或非目录,请工建立该目录.（理由是 一般项目是 建立在已经存在的git仓库目录中）。  dirPath='($dirPath)'";

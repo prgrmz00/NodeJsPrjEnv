@@ -1,12 +1,12 @@
 #!/usr/bin/nushell
 
 #[使用]
-#source /prj/script/NodeJsPrjEnv/mirrorCfg.nu
+#source /prj/NodeJsPrjEnv/mirrorCfg.nu
 # let pcf = (mirrorCfg "/app/nodejs18prj/")
 #^echo $pcf.NpmMirror
 
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
+source /prj/NodeJsPrjEnv/PrjCfg.nu
 
 def mirrorCfg [PrjHome: string] {
 

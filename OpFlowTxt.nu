@@ -1,7 +1,7 @@
 #!/usr/bin/nushell
 
 #[用法举例] 
-#  source /prj/script/NodeJsPrjEnv/OpFlowTxt.nu ; let op_flow_txt = (OpFlowTxt)
+#  source /prj/NodeJsPrjEnv/OpFlowTxt.nu ; let op_flow_txt = (OpFlowTxt)
 
 #外nushell 内bash
 def OpFlowTxt [ PrjHome:string  ] {
@@ -14,12 +14,12 @@ let op_flow_txt = $"""
 #(ansi yellow_bold)[nodejs项目环境流程]  #1~2. 新建项目nodejs环境  [刚已做,勿复做] (ansi reset)
 #步骤1. 以 pyNodeenv 创建 NodeEnv环境
 #步骤2:  对 nodejs项目环境 安装 基本工具 
-nushell  /prj/script/NodeJsPrjEnv/main.nu    --PrjHome /app/nodejs18prj/ --NodeVer  18.20.3
+nushell  /prj/NodeJsPrjEnv/main.nu    --PrjHome /app/nodejs18prj/ --NodeVer  18.20.3
 
 
 #(ansi yellow_bold)[2B. nushell下,  激活项目环境]  [现由此始] (ansi reset)
 /usr/bin/nushell #启动nushell
-source /prj/script/NodeJsPrjEnv/PrjNodeJsEnvActivate.nu
+source /prj/NodeJsPrjEnv/PrjNodeJsEnvActivate.nu
 $env.PATH = \(PrjNodeJsEnvActivate  --PrjHome /app/nodejs18prj\)
 which yarn
 
@@ -36,7 +36,7 @@ cd /app/nodejs18prj
 yarn ; yarn dev
 
 #可选:希望 create-vite 版本号是 6.3.1, 否则打印警告消息
-source /prj/script/NodeJsPrjEnv/_ver_mismatch_warning_print__create_vite.nu
+source /prj/NodeJsPrjEnv/_ver_mismatch_warning_print__create_vite.nu
 _ver_mismatch_warning_print__create_vite /app/nodejs18prj
 """;
 

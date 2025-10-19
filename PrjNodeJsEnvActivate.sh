@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #[使用]
-#PrjHome=/app/nodejs18prj source /prj/script/NodeJsPrjEnv/PrjNodeJsEnvActivate.sh 
+#PrjHome=/app/nodejs18prj source /prj/NodeJsPrjEnv/PrjNodeJsEnvActivate.sh 
 #which yarn # /app/nvm/versions/node/v18.20.4/bin/yarn
 
 set -eu

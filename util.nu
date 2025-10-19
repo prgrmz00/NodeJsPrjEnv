@@ -2,10 +2,10 @@
 
 
 #[用法举例] 
-#  source /prj/script/NodeJsPrjEnv/util.nu && 函数名比如OsCheck、dos2unix_dir、   函数参数
+#  source /prj/NodeJsPrjEnv/util.nu && 函数名比如OsCheck、dos2unix_dir、   函数参数
 #[功能描述] 提供工具函数 OsCheck, dos2unix_dir,  ,  ; 提供导出变量 powersh
 
-use /prj/script/NodeJsPrjEnv/base/ExitOk.nu MUt
+use /prj/NodeJsPrjEnv/base/ExitOk.nu MUt
 
 
 #[用法举例] 

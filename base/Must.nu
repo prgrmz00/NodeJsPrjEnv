@@ -2,14 +2,14 @@
 
 #[描述] nushell断言
 #[用法举例] 
-#1.#  use /prj/script/base/util/Must.nu MUt
+#1.#  use /prj/base/util/Must.nu MUt
 #  MUt Must_closure { 1/0 }  -13 "除0异常"
-#2.#  use /prj/script/base/util/Must.nu MUt [Must_closure,Must_true,Must_false]
+#2.#  use /prj/base/util/Must.nu MUt [Must_closure,Must_true,Must_false]
 #  Must_closure { /usr/bin/gcc } 14 "异常:命令退出代码非0"
 #  Must_closure { /bin/xxxxx } 15 "异常:无此命令"
 
 export module MUt {
-use /prj/script/base/exit_code/ExitOk.nu MUt
+use /prj/NodeJsPrjEnv/base/ExitOk.nu MUt
 #提供函数 ExitOk, ExitBad
 
 export def Must_closure [cmd: closure, errCode:int, txt: string ] {

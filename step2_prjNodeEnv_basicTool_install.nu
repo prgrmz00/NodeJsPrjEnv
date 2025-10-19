@@ -2,14 +2,14 @@
 
 #【描述】   对 nodejs项目环境 安装 基本工具 
 #【备注】  支持的执行环境: ubuntu22.04 
-#[使用] 请参考他中的调用语句 /prj/script/NodeJsPrjEnv/main.nu
+#[使用] 请参考他中的调用语句 /prj/NodeJsPrjEnv/main.nu
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
-source /prj/script/NodeJsPrjEnv/OpFlowTxt.nu
-use /prj/script/NodeJsPrjEnv/base/Must.nu MUt
+source /prj/NodeJsPrjEnv/PrjCfg.nu
+source /prj/NodeJsPrjEnv/OpFlowTxt.nu
+use /prj/NodeJsPrjEnv/base/Must.nu MUt
 # 激活conda_env 
-source /prj/script/NodeJsPrjEnv/mirrorCfg.nu
-source /prj/script/NodeJsPrjEnv/_assert_NodeBin_which.nu
+source /prj/NodeJsPrjEnv/mirrorCfg.nu
+source /prj/NodeJsPrjEnv/_assert_NodeBin_which.nu
 
 
 

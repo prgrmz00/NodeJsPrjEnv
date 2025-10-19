@@ -1,9 +1,9 @@
 #!/usr/bin/nushell
 
 #[使用] 
-#  参考 /prj/script/NodeJsPrjEnv/unit_test/PrjCfg_test.nu
+#  参考 /prj/NodeJsPrjEnv/unit_test/PrjCfg_test.nu
 
-use /prj/script/NodeJsPrjEnv/base/ExitOk.nu MUt
+use /prj/NodeJsPrjEnv/base/ExitOk.nu MUt
 
 #nu-0.102.0-x86_64 不支持类型别名, 只能重复出现类型
 #type PrjCfgType = record

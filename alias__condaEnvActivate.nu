@@ -5,13 +5,13 @@
 #【依赖】   
 #【术语】 
 #【用法举例】  
-# source /prj/script/NodeJsPrjEnv/alias__condaEnvActivate.nu
+# source /prj/NodeJsPrjEnv/alias__condaEnvActivate.nu
 # let pcf = (alias__condaEnvActivate "/app/nodejs18prj/")
 # ^$pcf._CondaPy --help
 # ^$pcf.Pip --help
 
 
-source /prj/script/NodeJsPrjEnv/PrjCfg.nu
+source /prj/NodeJsPrjEnv/PrjCfg.nu
 
 def alias__condaEnvActivate [PrjHome: string] {
 
